@@ -1,0 +1,74 @@
+{
+  "origin": "https://hospitalsnearme-9cp.pages.dev",
+  "siteName": "Hospitals Near Me",
+  "slug": "hospital-selection-and-emergency-visit-guide",
+  "categoryLabel": "hospital",
+  "kicker": "Hospital access and patient preparation",
+  "title": "Finding a Hospital in India: Emergency Care, Facilities and Visit Preparation",
+  "description": "A practical guide to checking hospital services, emergency access, departments, patient documents and official health scheme information in India.",
+  "intro": "A hospital map listing helps with discovery, but it cannot confirm bed availability, specialist presence, emergency capacity or treatment suitability. In an emergency, contact emergency services or the hospital directly; do not delay urgent care while comparing directory pages.",
+  "guideCardTitle": "Hospital guide: emergency access, facilities and patient documents",
+  "guideCardDescription": "Check hospital services and prepare information for a visit without relying on unverified availability claims.",
+  "sections": [
+    {
+      "heading": "For emergencies, call for urgent help first",
+      "body": "If someone has a life-threatening condition or needs immediate medical attention, use the appropriate emergency response channel and follow instructions from qualified responders. A directory entry may show the wrong entrance, incomplete phone details or a facility that does not provide the required emergency service. Contact the hospital or emergency service to confirm where to go.",
+      "points": [
+        "Do not delay urgent care to compare map listings.",
+        "Confirm the emergency entrance and contact number if safe to do so.",
+        "Share essential location information with responders.",
+        "Bring a companion and relevant medical records when practical."
+      ]
+    },
+    {
+      "heading": "Check the department and facility you need",
+      "body": "Hospitals differ in specialties, diagnostic services, operating hours, admission processes and insurance or scheme participation. A hospital listing does not confirm that a particular doctor, test, bed or treatment is available at the time you need it. Ask the hospital's official desk about the department, appointment, referral and current service status.",
+      "points": [
+        "Confirm the department or service before travelling.",
+        "Ask whether an appointment or referral is required.",
+        "Check diagnostic, pharmacy and accessibility arrangements separately.",
+        "Verify scheme or insurance eligibility with the hospital's official desk."
+      ]
+    },
+    {
+      "heading": "Prepare records and understand billing channels",
+      "body": "For a planned visit, carry prior prescriptions, test reports, a medication list and identification or scheme documents requested by the facility. Ask for an estimate and written billing explanation where relevant. Avoid posting personal health records or patient identifiers to public map feedback; use the hospital's secure patient channel.",
+      "points": [
+        "Keep copies of relevant reports and medication information.",
+        "Ask which documents are required for registration or admission.",
+        "Confirm cashless or public scheme eligibility through official channels.",
+        "Use secure contact methods for patient data and billing questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a hospital map listing confirm emergency bed availability?",
+      "a": "No. Availability changes in real time. Contact the hospital emergency desk or emergency services and do not rely on an old directory record."
+    },
+    {
+      "q": "How do I check whether a hospital has a particular specialty?",
+      "a": "Use the hospital's official website or enquiry desk and confirm the department's current service, appointment and referral process."
+    },
+    {
+      "q": "What should I carry for a planned hospital visit?",
+      "a": "Bring relevant medical reports, prescriptions, a current medication list and identification or scheme documents requested by the facility."
+    },
+    {
+      "q": "Where can I check official health scheme information?",
+      "a": "Use the relevant Government of India health scheme portal and confirm the hospital's current participation directly with its official desk."
+    }
+  ],
+  "sources": [
+    {
+      "label": "National Health Authority",
+      "url": "https://nha.gov.in/",
+      "note": "Official health programme and digital health information."
+    },
+    {
+      "label": "Ayushman Bharat PM-JAY",
+      "url": "https://pmjay.gov.in/",
+      "note": "Official scheme information and eligibility resources."
+    }
+  ]
+}
