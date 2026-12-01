@@ -70,5 +70,66 @@
       "url": "https://pmjay.gov.in/",
       "note": "Official scheme information and eligibility resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "hospital-emergency-department-and-visit-preparation-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "hospital",
+      "title": "Choosing a Hospital or Emergency Department: Location and Visit Preparation",
+      "description": "A practical hospital visit guide covering emergency access, department confirmation, documents, accessibility and safe use of official contacts.",
+      "intro": "A hospital map listing helps you identify a facility, but it does not confirm bed availability, specialist presence, emergency capacity or current waiting times. For an immediate emergency in India, call 112 or seek the nearest appropriate emergency service rather than delaying for online comparisons.",
+      "sections": [
+        {
+          "heading": "Choose the right facility for the urgency",
+          "body": "For life-threatening symptoms or serious injury, use emergency services immediately. For planned care, confirm that the hospital has the required department and that the clinician or service is available. A directory category or rating does not establish clinical capability, quality or suitability for a particular patient.",
+          "points": [
+            "For an emergency in India, call 112 or use the nearest appropriate emergency service.",
+            "For planned care, confirm the department and appointment directly.",
+            "Do not delay urgent treatment to compare online listings."
+          ]
+        },
+        {
+          "heading": "Prepare for a planned hospital visit",
+          "body": "Ask the hospital what documents and prior reports are needed for registration or a consultation. Carry a list of current medicines, allergies and relevant medical history where possible. Confirm the entrance, department location, appointment time and whether an attendant or specific preparation is required.",
+          "points": [
+            "Confirm the clinic or department, date and entrance with the hospital.",
+            "Carry relevant reports, prescriptions and identification requested by the facility.",
+            "Share medication and allergy information with the treating team."
+          ]
+        },
+        {
+          "heading": "Check access, billing and official information",
+          "body": "Hospitals may have separate emergency, outpatient and visitor entrances. Ask about ramps, lifts, parking and attendant rules. For charges or insurance, request the hospital's current written information and keep receipts. Use official hospital contacts for complaints or records requests, and protect personal medical information.",
+          "points": [
+            "Confirm the correct entrance for emergency, outpatient or visitor access.",
+            "Ask about accessibility and billing or insurance procedures.",
+            "Use official channels for medical records and complaints."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a map listing confirm that a hospital has beds available?",
+          "a": "No. Bed, specialist and emergency capacity are live operational details. Contact the facility or emergency services where appropriate."
+        },
+        {
+          "q": "What should I do in a medical emergency?",
+          "a": "Do not wait for an online directory comparison. Call 112 in India or seek the nearest appropriate emergency service immediately."
+        },
+        {
+          "q": "Can I rely on online hospital ratings to select treatment?",
+          "a": "Ratings are not a clinical assessment. Confirm the required department and discuss treatment choices with qualified healthcare professionals."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Emergency Response Support System — 112 India",
+          "url": "https://112.gov.in/",
+          "note": "Official emergency response contact for India."
+        }
+      ]
+    }
   ]
 }
